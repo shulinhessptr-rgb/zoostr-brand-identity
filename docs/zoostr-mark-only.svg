@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Zoostr Mark Icon">
+  <title>Zoostr Mark Icon</title>
+  <defs>
+    <linearGradient id="emberMain" x1="15%" y1="88%" x2="85%" y2="12%">
+      <stop offset="0%" stop-color="#FF4D00" />
+      <stop offset="48%" stop-color="#FF8A1F" />
+      <stop offset="100%" stop-color="#FFE07D" />
+    </linearGradient>
+    <linearGradient id="hearthArch" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFE07D" />
+      <stop offset="45%" stop-color="#FF7A1A" />
+      <stop offset="100%" stop-color="#9A2D0C" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#0B0D14" />
+  <g transform="translate(256, 286) scale(0.84)">
+    <path d="M -176 146 L -176 -34 C -176 -140, -104 -216, -24 -226 L -24 -180 C -82 -170, -130 -114, -130 -34 L -130 146 Z" fill="url(#hearthArch)" />
+    <path d="M 176 146 L 176 -34 C 176 -140, 104 -216, 24 -226 L 24 -180 C 82 -170, 130 -114, 130 -34 L 130 146 Z" fill="url(#hearthArch)" />
+    <rect x="-176" y="168" width="352" height="22" rx="11" fill="#1F293D" />
+    <rect x="-112" y="168" width="224" height="22" rx="11" fill="url(#emberMain)" />
+    <path d="M 0 -274 C 8 -232, 22 -218, 64 -210 C 22 -202, 8 -188, 0 -146 C -8 -188, -22 -202, -64 -210 C -22 -218, -8 -232, 0 -274 Z" fill="#FFE58F" />
+    <path d="M -92 -106 L 94 -106 L 94 -58 L -26 76 L 94 76 L 94 126 L -96 126 L -96 78 L 24 -56 L -92 -56 Z" fill="url(#emberMain)" />
+  </g>
+</svg>

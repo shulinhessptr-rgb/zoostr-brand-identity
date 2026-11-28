@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="Zoostr Mark and Wordmark">
+  <title>Zoostr — Creator Hearth on Sparkz</title>
+  <desc>Original geometric hearth-and-spark Z monogram plus ZOOSTR wordmark engineered for dark backgrounds.</desc>
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="39%" r="48%">
+      <stop offset="0%" stop-color="#FF6B1A" stop-opacity="0.22" />
+      <stop offset="52%" stop-color="#B83B0A" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0B0D14" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="emberMain" x1="15%" y1="88%" x2="85%" y2="12%">
+      <stop offset="0%" stop-color="#FF4D00" />
+      <stop offset="48%" stop-color="#FF8A1F" />
+      <stop offset="100%" stop-color="#FFE07D" />
+    </linearGradient>
+    <linearGradient id="hearthArch" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFE07D" />
+      <stop offset="45%" stop-color="#FF7A1A" />
+      <stop offset="100%" stop-color="#9A2D0C" />
+    </linearGradient>
+    <linearGradient id="wordmarkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF7E6" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Dark Canvas -->
+  <rect width="1024" height="1024" fill="#0B0D14" />
+  <rect width="1024" height="1024" fill="url(#bgGlow)" />
+
+  <!-- Subtle Geometric Hearth Frame -->
+  <rect x="44" y="44" width="936" height="936" rx="72" fill="none" stroke="#1E2538" stroke-width="2" />
+
+  <!-- MARK: Faceted Creator Hearth Crucible + Rising Boost-Z + 4-Point Spark -->
+  <g transform="translate(512, 396)">
+    <!-- Outer Hearth Arch (open at base like a forge hearth, crowned by a spark notch) -->
+    <path
+      d="M -176 146
+         L -176 -34
+         C -176 -140, -104 -216, -24 -226
+         L -24 -180
+         C -82 -170, -130 -114, -130 -34
+         L -130 146
+         Z"
+      fill="url(#hearthArch)"
+      opacity="0.92"
+    />
+    <path
+      d="M 176 146
+         L 176 -34
+         C 176 -140, 104 -216, 24 -226
+         L 24 -180
+         C 82 -170, 130 -114, 130 -34
+         L 130 146
+         Z"
+      fill="url(#hearthArch)"
+      opacity="0.92"
+    />
+
+    <!-- Hearth Base Ember Bar -->
+    <rect x="-176" y="168" width="352" height="22" rx="11" fill="#1F293D" />
+    <rect x="-112" y="168" width="224" height="22" rx="11" fill="url(#emberMain)" />
+
+    <!-- Crown Spark (4-point star igniting above the hearth) -->
+    <path
+      d="M 0 -274
+         C 8 -232, 22 -218, 64 -210
+         C 22 -202, 8 -188, 0 -146
+         C -8 -188, -22 -202, -64 -210
+         C -22 -218, -8 -232, 0 -274 Z"
+      fill="#FFE58F"
+      filter="url(#softGlow)"
+    />
+
+    <!-- Bold Angular Boost-Z Monogram Inside the Hearth -->
+    <path
+      d="M -92 -106
+         L 94 -106
+         L 94 -58
+         L -26 76
+         L 94 76
+         L 94 126
+         L -96 126
+         L -96 78
+         L 24 -56
+         L -92 -56
+         Z"
+      fill="url(#emberMain)"
+    />
+
+    <!-- Secondary Rising Micro-Sparks (Boostr momentum) -->
+    <path d="M 122 -148 L 128 -132 L 144 -126 L 128 -120 L 122 -104 L 116 -120 L 100 -126 L 116 -132 Z" fill="#FFD166" />
+    <circle cx="-116" cy="-126" r="7" fill="#FF8A1F" opacity="0.85" />
+  </g>
+
+  <!-- WORDMARK: ZOOSTR -->
+  <g transform="translate(512, 742)" text-anchor="middle">
+    <text
+      x="0"
+      y="0"
+      font-family="'Inter', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif"
+      font-size="136"
+      font-weight="800"
+      letter-spacing="18"
+      fill="url(#wordmarkGrad)"
+    >ZOOSTR</text>
+    <text
+      x="0"
+      y="64"
+      font-family="'Inter', 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif"
+      font-size="28"
+      font-weight="600"
+      letter-spacing="11"
+      fill="#FF9E44"
+      opacity="0.92"
+    >CREATOR HEARTH · SPARKZ</text>
+  </g>
+</svg>
